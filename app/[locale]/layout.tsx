@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
+import { Analytics } from "@/components/layout/analytics";
 import { Footer } from "@/components/layout/footer";
 import { type Locale, locales } from "@/lib/i18n";
 import "@/styles/globals.css";
@@ -157,6 +158,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 						<Footer />
 					</NextIntlClientProvider>
 				</ThemeProvider>
+				<Analytics />
 			</body>
 		</html>
 	);
